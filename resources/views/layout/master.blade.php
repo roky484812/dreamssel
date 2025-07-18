@@ -18,7 +18,8 @@
         }
     </style>
     <link rel="shortcut icon" href="{{ asset('assets/admin/images/brand/white_single_logo.svg') }}" type="image/x-icon">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    {{-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /> --}}
+    <link rel="stylesheet" href="{{ asset('assets/client/vendor/fontawesome-free-6.5.1/css/all.min.css') }}">
     <!-- font-family -->
     <link
         href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
@@ -126,7 +127,7 @@
     <div class="drawer-overlay"></div>
 
     <header class="">
-        @if (isset($_announcement))  
+        @if (isset($_announcement))
         <div class="status-bar-top">
             <div class="container statusBar">
                 <p class="status-offer">
@@ -177,15 +178,15 @@
                         <a href="{{ route('home.cart') }}">
                             <i class="fa-solid fa-cart-shopping"></i>
                         </a>
-                        
-                        <a href="@if(auth()->user()) 
+
+                        <a href="@if(auth()->user())
                                     @if( auth()->user()->role == 1 || auth()->user()->role == 2)
-                                        {{ route('admin.dashboard') }} 
+                                        {{ route('admin.dashboard') }}
                                     @else
-                                        {{ route('home.accountPage') }} 
+                                        {{ route('home.accountPage') }}
                                     @endif
                                 @else
-                                    {{ route('home.accountPage') }} 
+                                    {{ route('home.accountPage') }}
                                 @endif">
                                     <i class="fa-regular fa-user"></i></a>
                     </div>
@@ -213,7 +214,7 @@
                                 <a href="https://pirhotech.com/"><img class="bg-transparent" src="{{ asset('assets/client/images/whitelogoPiRhoTech.svg') }}" alt="Logo"></a>
                             </div>
                         </div>
-                        
+
                     </div>
                     <div class="col">
                         <h6>Support</h6>
@@ -283,7 +284,8 @@
     <script src="{{ asset('assets/client/js/index.js') }}"></script>
     <script src="{{ asset('assets/client/vendor/bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js') }}"></script>
     <!-- Font Awesome -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+    {{-- <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script> --}}
+    <script src="{{ asset('assets/client/vendor/fontawesome-free-6.5.1/js/all.min.js') }}"></script>
     <!-- Custom JavaScript -->
     <script src="{{ asset('assets/client/js/viewProduct.js') }}"></script>
     {{-- <script src="{{ asset('assets/client/js/cart.js') }}"></script> --}}
